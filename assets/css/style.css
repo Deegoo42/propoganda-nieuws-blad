@@ -69,6 +69,13 @@ hr { border: 0; border-top: 1px solid var(--rule); }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 24px; min-height: 48px; padding: 12px 20px; background: var(--green); color: white; font-size: 14px; font-weight: 600; text-decoration: none; transition: background 160ms; }
 .button:hover { background: #38533d; color: white; }
 .lead-image { width: 100%; height: auto; }
+.rail-bulletin { padding: 28px; background: var(--green); color: var(--paper); border-top: 7px solid #efc64a; }
+.rail-bulletin .rail-label { color: #efc64a; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.rail-bulletin .rail-status { font-family: var(--serif); font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.15; letter-spacing: -0.04em; margin-bottom: 16px; }
+.rail-bulletin .rail-footnote { border-top: 1px solid #617362; padding-top: 16px; margin: 20px 0 0; color: #dce2d7; font-size: 13px; }
+.chat-evidence { margin: 28px 0; }
+.chat-evidence img { width: 100%; max-width: 800px; height: auto; image-rendering: pixelated; }
+.rail-feature .chat-evidence { margin-bottom: 0; }
 .building-update { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: center; padding-bottom: 40px; }
 .building-update img, .building-photo img { width: 100%; height: auto; }
 .building-update p:not(.eyebrow) { color: var(--muted); }
